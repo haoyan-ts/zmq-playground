@@ -1,0 +1,6 @@
+pyzmq
+msgpack
+msgpack-numpy
+numpy
+loguru
+
